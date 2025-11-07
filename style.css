@@ -1,0 +1,242 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body{
+  background-color: rgb(0, 0, 33) ;
+  color: white;
+
+}
+nav{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 90px;
+  background-color: rgb(21, 21, 77);
+}
+nav ul{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+nav ul li{
+  list-style: none;
+  margin: 0 23px;
+}
+nav ul li a{
+  text-decoration: none;
+  color:white;
+}
+nav ul li a:hover{
+  color: rgb(114, 114, 238);
+  font-size: 1.01rem;
+}
+.left{
+  font-size: 1.5rem;
+}
+
+.firstsection{
+  display: flex;
+  justify-content: space-around;
+  margin: 120px 0;
+}
+.firstsection div{
+ width: 30%;
+ 
+}
+.rightsection img{
+  width: 250px;             
+  height: 250px;            
+  object-fit: cover;        
+  border-radius: 50%;    
+  border: 3px solid rgb(54, 53, 52);  ;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+.leftsection h3 {
+  font-size: 2rem;
+}
+.leftsection .btn{
+  padding: 12px;
+  background: #1e2167;
+  color: white;
+  border: 1.5px solid white;
+  border-radius: 6px;
+  font-size: 15px;
+   min-height: 44px; 
+  cursor: pointer;
+}
+span{
+  color: rgb(238, 167, 74);
+}
+footer {
+  background-color: #0e0e1a;
+  color: white;
+  padding: 40px 0;
+  font-size: 0.95rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.footer-section {
+  width: 250px;
+  margin: 10px;
+}
+
+.footer-section h3, .footer-section h4 {
+  color: rgb(238, 167, 74);
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 6px 0;
+}
+
+.footer-section ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  color: rgb(114, 114, 238);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid rgb(50, 50, 80);
+  padding-top: 10px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+  .firstsection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 80px 20px;
+  }
+
+  .firstsection div {
+    width: 80%;
+  }
+
+  .rightsection img {
+    width: 220px;
+    height: 220px;
+    margin-top: 30px;
+  }
+
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  nav ul {
+    margin-top: 10px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .left {
+    font-size: 1.3rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav ul li {
+    margin: 8px 0;
+  }
+
+  .firstsection {
+    flex-direction: column;
+    text-align: center;
+    margin: 60px 20px;
+  }
+
+  .leftsection h3 {
+    font-size: 1.5rem;
+  }
+
+  .rightsection img {
+    width: 180px;
+    height: 180px;
+  }
+
+  footer {
+    text-align: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin: 15px 0;
+  }
+}
+
+/* For very small phones (below 480px) */
+@media (max-width: 480px) {
+  .left {
+    font-size: 1.2rem;
+  }
+
+  nav ul li {
+    margin: 6px 0;
+  }
+
+  .leftsection h3 {
+    font-size: 1.3rem;
+  }
+
+  .leftsection h4 {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .rightsection img {
+    width: 150px;
+    height: 150px;
+  }
+
+  footer {
+    font-size: 0.85rem;
+  }
+}
+
+ 
+
