@@ -2,91 +2,92 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aakriti Gupta | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
 </head>
 
 <body>
+
   <header>
     <nav>
-      <div class="left">Aakriti's Portfolio</div>
+      <div class="left">Aakriti<span> Gupta</span></div>
       <div class="right">
         <ul>
-          <li><a href="/"> Home </a></li>
-          <li><a href="/"> About</a></li>
-          <li><a href="/"> Service</a></li>
-          <li><a href="/"> Project</a></li>
-          <li><a href="/"> Contact me </a></li>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
   </header>
 
+
   <main>
     <section class="firstsection">
-
       <div class="leftsection">
-        <h3> <span>Hello! I am Aakriti Gupta</span></h3>
-        <br>
-        <br>
-        <h4>
-          A dedicated <strong>Frontend Developer</strong> skilled in
+        <h3>Hello! I’m <span class="name">Aakriti Gupta</span></h3>
+        <h4 class="typing-text"></h4>
+        <p>
+          A passionate <strong>Frontend Developer</strong> skilled in
           <strong>HTML, CSS, JavaScript, and React</strong>.
-          I build responsive and user-friendly web applications with clean design and efficient code.
-          Currently, I’m seeking an internship opportunity to grow and contribute as a developer.
-        </h4>
+          I design and build responsive, elegant, and user-friendly web
+          interfaces. Currently, I’m looking for an opportunity to grow and
+          contribute as a creative developer.
+        </p>
 
-        <br>
-
-        <br>
-        <a href="files/resume.pdf" download="Aakriti_Gupta_Resume.pdf">
-          <button class="btn">Download Resume</button>
-        </a>
-        <button id="githubBtn" class="btn" aria-label="Open Aakriti's GitHub">Visit Github</button>
-
+        <div class="btn-container">
+          <a href="files/resume.pdf" download="Aakriti_Gupta_Resume.pdf" class="btn">Download Resume</a>
+          <button id="githubBtn" class="btn outline">Visit Github</button>
+        </div>
       </div>
 
       <div class="rightsection">
-        <img src="images/profile.jpg" alt="Profile picture">
+        <img src="images/profile.jpg" alt="Aakriti Gupta" />
       </div>
-
-
     </section>
   </main>
+
 
   <footer>
     <div class="footer-container">
       <div class="footer-section">
-        <h3> Aakriti's Portfolio</h3>
+        <h3>Aakriti's Portfolio</h3>
         <p>Frontend Developer | React | JavaScript | CSS</p>
-      </div>
-      <div class="footer-section">
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Project</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
       </div>
 
       <div class="footer-section">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section" id="contact">
         <h4>Contact</h4>
-        <p>Email:- aakritigupta723@gmail.com</p>
-        <p>LinkedIn:<a href="#">Aakriti Gupta</a></p>
+        <p>
+          Email:
+          <a href="mailto:aakritigupta723@gmail.com">aakritigupta723@gmail.com</a>
+        </p>
+        <p>
+          LinkedIn:
+          <a href="#">Aakriti Gupta</a>
+        </p>
       </div>
     </div>
 
     <div class="footer-bottom">
-      <p>Copyright &#169 2025 Aakriti Gupta. All right reserved.</p>
-
+      <p>© 2025 Aakriti Gupta. All rights reserved.</p>
     </div>
-
   </footer>
 
-  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   <script src="Script.js"> </script>
 </body>
 
